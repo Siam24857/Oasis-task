@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TempConvert | Temperature Converter</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2-family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-animation">
+        <div class="gradient-orb orb-1"></div>
+        <div class="gradient-orb orb-2"></div>
+    </div>
+
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">TempConvert</div>
+            <ul class="nav-links">
+                <li><a href="#converter">Converter</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav> 
+    </header>
+
+    <main class="main-content">
+        <section class="hero">
+            <h1 class="hero-title">Temperature Converter</h1>
+            <p class="hero-subtitle">Convert seamlessly between Celsius, Fahrenheit, and Kelvin in real time</p>
+        </section>
+
+        <section id="converter" class="converter-section">
+            <div class="converter-container">
+                <div class="input-group">
+                    <label for="temp-input" class="input-label">Enter Temperature</label>
+                    <div class="input-wrapper">
+                        <input
+                            type="number"
+                            id="temp-input"
+                            class="temp-input"
+                            placeholder="0"
+                            min="-999999"
+                            max="999999"
+                            step="0.01"
+                            autocomplete="off"
+                        />
+                        <span class="input-icon">°</span>
+                    </div>
+                    <p id="error-message" class="error-message" aria-live="polite"></p>
+                </div>
+
+                <div class="unit-group">
+                    <label class="unit-label">From</label>
+                    <select id="from-unit" class="unit-select">
+                        <option value="celsius">Celsius (°C)</option>
+                        <option value="fahrenheit">Fahrenheit (°F)</option>
+                        <option value="kelvin">Kelvin (K)</option>
+                    </select>
+                </div>
+
+                <div class="unit-group">
+                    <label class="unit-label">Convert To</label>
+                    <select id="to-unit" class="unit-select">
+                        <option value="all">All Units</option>
+                        <option value="celsius">Celsius (°C)</option>
+                        <option value="fahrenheit">Fahrenheit (°F)</option>
+                        <option value="kelvin">Kelvin (K)</option>
+                    </select>
+                </div>
+
+                <button id="convert-btn" class="convert-btn">
+                    <span class="btn-text">Convert</span>
+                    <span class="btn-icon">→</span>
+                </button>
+
+                <div id="result-area" class="result-area">
+                    <p class="result-placeholder">Your converted results will appear here</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="faq-section">
+            <div class="faq-container">
+                <h2 class="faq-title">Frequently Asked Questions</h2>
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <h3 class="faq-question">What is absolute zero?</h3>
+                        <p class="faq-answer">
+                            Absolute zero is the lowest possible temperature, where molecular motion stops.
+                            It is 0 K (Kelvin), -273.15°C, or -459.67°F. Temperatures below these values
+                            are physically impossible.
+                        </p>
+                    </div>
+                    <div class="faq-item">
+                        <h3 class="faq-question">Why can't I enter certain values?</h3>
+                        <p class="faq-answer">
+                            If you enter a temperature below absolute zero, the converter will show an
+                            error message. Absolute zero in Kelvin is 0 K — no negative Kelvin values
+                            exist.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <div class="contact-container">
+                <p class="contact-text">Have a question? Contact us at</p>
+                <a href="mailto:info@tempconvert.example" class="contact-link">info@tempconvert.example</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">TempConvert</div>
+            <p class="footer-text">© 2024 TempConvert. Built with HTML, CSS & JavaScript.</p>
+            <div class="social-links">
+                <a href="#" class="social-link" aria-label="GitHub">GH</a>
+                <a href="#" class="social-link" aria-label="LinkedIn">LI</a>
+                <a href="#" class="social-link" aria-label="Twitter">TW</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
